@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>AJ TOSS LINE | Official</title>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1477814423859390');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1477814423859390&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        :root {
+            --cherry-bright: #ff0844;
+            --cherry-deep: #800020;
+            --glass-shine: rgba(255, 255, 255, 0.6);
+        }
+
+        body { 
+            margin: 0; padding: 0; background: #000; color: #fff; 
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh;
+            overflow: hidden;
+        }
+
+        .card { 
+            width: 85%; max-width: 400px; padding: 55px 25px; 
+            background: #0a0a0a; border-radius: 50px; text-align: center; position: relative;
+            border: 1px solid #1a1a1a;
+            box-shadow: 0 0 50px rgba(255, 0, 0, 0.15);
+            display: flex; flex-direction: column; align-items: center;
+        }
+
+        .profile-container {
+            width: 145px; height: 145px; margin-bottom: 25px; border-radius: 50%;
+            padding: 4px; position: relative;
+            background: linear-gradient(135deg, var(--cherry-bright), #111, var(--cherry-bright));
+            box-shadow: 0 0 35px rgba(255, 8, 68, 0.5);
+        }
+
+        .profile-img { 
+            width: 100%; height: 100%; object-fit: cover; border-radius: 50%;
+            display: block; background: #000;
+        }
+
+        h1 { font-size: 32px; font-weight: 900; margin: 0; text-transform: uppercase; letter-spacing: -1px; }
+        .sub-header { color: var(--cherry-bright); font-size: 13px; letter-spacing: 2px; font-weight: 700; margin: 12px 0 45px; text-transform: uppercase; }
+
+        .btn-wrapper { width: 100%; display: flex; justify-content: center; }
+
+        .btn-cherry-crystal {
+            display: block; width: 100%; padding: 22px 0; border-radius: 50px;
+            font-size: 20px; font-weight: 900; border: none; cursor: pointer;
+            text-decoration: none; text-transform: uppercase; color: #fff;
+            background: linear-gradient(135deg, #ff0844 0%, #d4145a 50%, #800020 100%);
+            box-shadow: 
+                0 15px 35px rgba(255, 8, 68, 0.4),
+                inset 0 5px 12px rgba(255, 255, 255, 0.5),
+                inset 0 -5px 12px rgba(0, 0, 0, 0.4);
+            position: relative; overflow: hidden;
+            transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .btn-cherry-crystal::before {
+            content: ''; position: absolute; top: 0; left: -150%;
+            width: 100%; height: 100%;
+            background: linear-gradient(90deg, transparent, var(--glass-shine), transparent);
+            transform: skewX(-25deg);
+            animation: crystalSweep 3.5s infinite;
+        }
+
+        @keyframes crystalSweep {
+            0% { left: -150%; }
+            25% { left: 150%; }
+            100% { left: 150%; }
+        }
+
+        .btn-cherry-crystal:hover { transform: scale(1.03); }
+
+        .stats-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr);
+            width: 100%; gap: 10px; margin-top: 50px; border-top: 1px solid #1a1a1a; padding-top: 30px;
+        }
+
+        .stat-val { font-size: 22px; font-weight: 900; color: #fff; margin-bottom: 4px; }
+        .stat-label { font-size: 10px; font-weight: 700; color: #444; text-transform: uppercase; letter-spacing: 1px; }
+
+        .footer { margin-top: 50px; font-size: 10px; color: #1a1a1a; letter-spacing: 3px; font-weight: 800; }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="profile-container">
+            <img src="https://i.ibb.co/20ffmCRG/LS20260427001930.jpg" alt="AJ" class="profile-img">
+        </div>
+        
+        <h1>AJ TOSS LINE</h1>
+        <div class="sub-header">Expert Strategy learning</div>
+
+        <div class="btn-wrapper">
+            <a href="https://t.me/+RugIz1RKvQcwODBl" class="btn-cherry-crystal">Join Telegram</a>
+        </div>
+
+        <div class="stats-grid">
+            <div class="item"><div class="stat-val">99%</div><div class="stat-label">Accuracy</div></div>
+            <div class="item"><div class="stat-val">FREE</div><div class="stat-label">Access</div></div>
+            <div class="item"><div class="stat-val">24/7</div><div class="stat-label">Updates</div></div>
+        </div>
+    </div>
+
+    <div class="footer">DESIGN BY AJ</div>
+
+</body>
+</html>
